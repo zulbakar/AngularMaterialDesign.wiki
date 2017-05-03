@@ -1,7 +1,7 @@
 # Angular Material Boilerplate
-A boilerplate for Material Design applications using Angular 1.x and Angular Material. This project uses the latest master branch of Angular Material to build the application. using yo generator, grunt
+A boilerplate for Material Design applications using Angular 1.x and Angular Material. This project uses the latest master branch of Angular Material to build the application. using yo generator, grunt as task runner
 
-![angular material boilerplate](https://drive.google.com/file/d/0B4qPAiT2OtKFWTJrbnhNc0dRdEU/view?usp=sharing)
+![angular material boilerplate](https://4.bp.blogspot.com/-YVrY-zrEY1o/WQlVyVqbCRI/AAAAAAAABFU/rKrkB7VXEDou-y7av53W4FWhz3cakkD5wCLcB/s1600/angular-boilerplate.png)
 
 # Getting Started
 Clone this repository and execute the following commands in a terminal:
