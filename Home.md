@@ -1,7 +1,7 @@
-# angular-material-boilerplate
-A boilerplate for Material Design applications using Angular 1.x and Angular Material.
+# Angular Material Boilerplate
+A boilerplate for Material Design applications using Angular 1.x and Angular Material. This project uses the latest master branch of Angular Material to build the application. using yo generator, grunt
 
-<img src=""/>
+
 
 # Getting Started
 Clone this repository and execute the following commands in a terminal:
@@ -11,3 +11,19 @@ Clone this repository and execute the following commands in a terminal:
 > * bower update
 > * grunt serve
 
+# Change Theme Color
+open file app.js
+
+
+### primary Color
+change **bold** text
+> var primaryColorMap = $mdThemingProvider.extendPalette('**blue**', {
+>       '500': '**#0288d1**'
+>     });
+
+
+### accents Color
+change **bold** text 
+> var accentsColorMap = $mdThemingProvider.extendPalette('**pink**', {
+>       'A200': '**#e91e63**'
+>     });
